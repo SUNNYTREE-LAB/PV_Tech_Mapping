@@ -1,0 +1,16 @@
+# Install the PyTorch build appropriate for your CUDA environment.
+torch==2.7.0
+
+# Numerical computing and image processing
+numpy==2.0.2
+scikit-image==0.24.0
+Pillow==11.2.1
+opencv-python==4.13.0.92
+
+# Model components and evaluation
+einops==0.8.1
+scikit-learn==1.6.1
+
+# Logging and progress reporting
+loguru==0.7.3
+tqdm==4.67.1
