@@ -29,13 +29,13 @@ Our technology-resolved PV mapping product is publicly available on [Zenodo](htt
 
 The global mapping product shows the distribution of module technologies at individual PV plants. In the Fig. 1, each point represents a plant. Colour indicates module technology and point size indicates installed capacity. The profiles beside and below the world map show total capacity in 2° latitude and longitude bands.
 
-![Global distribution of PV plants by module technology and capacity, with seven regional enlargements and capacity profiles](asset/pv_tech_mapping.png)
+![Global distribution of PV plants by module technology and capacity, with seven regional enlargements and capacity profiles](asset/pv_tech_mapping.jpg)
 
 
 ## 📖 Abstract
 Rapid expansion of global solar photovoltaic (PV) locks in substantial waste containing valuable metals and potential pollutants. Yet assessments assuming regional technology averages obscure differences in module composition and treatment. Here we develop a technology-resolved global asset inventory to classify five technologies across 37,545 utility-scale PV plants, and reconstruct their deployment and technological transitions from 1984 to 2025. Under early-loss assumptions, cumulative retired system waste reaches 188.5-277.4 Mt by 2050, with US$380 billion recoverable in the net-zero scenario. Precious-metal hotspots coincide with pollution risks from crystalline-silicon (c-Si), but diverge from co-occurring potential pollutants and critical minerals in thin-film modules. Although thin films represent under 1.9% of capacity, 65.0% of their retired mass falls within c-Si-dominated areas. For a fixed collection area, plant-level technology labels raise thin-film coverage from 60.6% under volume-based siting to 97.7%, sharply cutting search costs for targeted recovery of scarce and high-risk waste. From thin-film distributions, we propose 12 candidate centres worldwide to assess dedicated-line recycling feedstock. Our results show that tailoring recycling to module composition and retirement timing strengthens critical-mineral circularity and reduces pollution risks at source. This study informs differentiated global PV recycling, supporting sustainable PV expansion.
 
-![Study framework linking satellite-based PV mapping to material flow analysis and recycling network planning](asset/framework.png)
+![Study framework linking satellite-based PV mapping to material flow analysis and recycling network planning](asset/framework.jpg)
 
 *The code in this repository covers the two mapping stages in the left panel. The study uses the resulting inventory to estimate when and where modules will retire and to assess recycling options by technology.*
 
@@ -58,11 +58,11 @@ Plant-level labels help locate thin-film modules even in regions dominated by cr
 
 ## 📗Datasets
 <center>
-    <img src="asset/global_pv_seg_dataset.png" alt="Global_PV_seg_dataset.">
+    <img src="asset/global_pv_seg_dataset.jpg" alt="Global_PV_seg_dataset.">
 </center>
 `Global_PV_seg_dataset.zip` contains the global utility-scale PV power plant segmentation dataset developed in this study.
 <center>
-    <img src="asset/global_pv_cls_dataset.png" alt="Global_PV_cls_dataset.">
+    <img src="asset/global_pv_cls_dataset.jpg" alt="Global_PV_cls_dataset.">
 </center>
 `Global_PV_cls_data.zip` contains the PV module technology data at the power-plant scale.
 
