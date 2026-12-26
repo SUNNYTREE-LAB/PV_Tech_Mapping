@@ -56,6 +56,20 @@ Rapid expansion of global solar photovoltaic (PV) locks in substantial waste con
 
 Plant-level labels help locate thin-film modules even in regions dominated by crystalline silicon. For example, recyclers can use the map to find CdTe plants when assessing how much material a dedicated tellurium recovery line could receive.
 
+## 📗Datasets
+<center>
+    <img src="asset/global_pv_seg_dataset.png" alt="Global_PV_seg_dataset.">
+</center>
+`Global_PV_seg_dataset.zip` contains the global utility-scale PV power plant segmentation dataset developed in this study.
+<center>
+    <img src="asset/global_pv_cls_dataset.png" alt="Global_PV_cls_dataset.">
+</center>
+`Global_PV_cls_data.zip` contains the PV module technology data at the power-plant scale.
+
+`Global_PV_cls_dataset.zip` contains the global dataset used for PV module technology classification in this study.
+
+The dataset can be downloaded from [Zenodo dataset](https://zenodo.org/records/21903668).
+
 ## 🛠️ Getting Started
 
 Choose a task and place the corresponding images and masks from the [Zenodo dataset](https://zenodo.org/records/21903668) in the data directory below. Download the trained weights and save them at the indicated path, creating directories as needed. All paths are relative to the repository root.
