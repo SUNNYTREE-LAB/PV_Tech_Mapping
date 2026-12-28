@@ -60,10 +60,12 @@ Plant-level labels help locate thin-film modules even in regions dominated by cr
 <center>
     <img src="asset/global_pv_seg_dataset.jpg" alt="Global_PV_seg_dataset.">
 </center>
+
 `Global_PV_seg_dataset.zip` contains the global utility-scale PV power plant segmentation dataset developed in this study.
 <center>
     <img src="asset/global_pv_cls_dataset.jpg" alt="Global_PV_cls_dataset.">
 </center>
+
 `Global_PV_cls_data.zip` contains the PV module technology data at the power-plant scale.
 
 `Global_PV_cls_dataset.zip` contains the global dataset used for PV module technology classification in this study.
