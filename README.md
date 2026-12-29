@@ -15,10 +15,10 @@
   <sup>*</sup>Corresponding author
 </p>
 
-<h5 align="center">
+<h3 align="center">
 
-[arXiv](https://link.springer.com/article/10.1007/s11432-025-5107-7)
-</h5>
+[arXiv](https://doi.org/10.48550/arXiv.2612.42275)
+</h3>
 
 We mapped five photovoltaic (PV) module technologies across **37,545 utility-scale plants** worldwide and reconstructed their deployment from **1984 to 2025**. This repository provides the two models we used to locate PV arrays in satellite imagery and identify their module technologies.
 
@@ -107,15 +107,15 @@ For the expected file layout, training commands and evaluation metrics, see the 
 
 If you use this code in your research, please cite our preprint. If you use the mapping product or dataset, please also cite the preprint or corresponding Zenodo record.
 ```bibtex
-@article{FusionPVMapping,
-  title={Global high-resolution mapping of photovoltaic power plants from 2019 to 2025 using unsupervised index-based multi-source data fusion method},
-  author={Xiaopeng Zeng, Weilu Sun, Mingming Jia, Zhaohui Xue, Chan Zhou, and Liqun Sun},
-  journal={International Journal of Applied Earth Observation and Geoinformation},
-  year={2025},
-  volume={145},
-  pages={105005},
-  issn={1569-8432},
-  doi={https://doi.org/10.1016/j.jag.2025.105005}
+@misc{zeng2026photovoltaic,
+  title={Global technology-resolved mapping enables differentiated photovoltaic recycling},
+  author={Zeng, Xiaopeng and Sun, Weilu and Yuan, Yifei and Wang, Zaiwei and Sun, Liqun},
+  year={2026},
+  eprint={2612.42275},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  doi={10.48550/arXiv.2612.42275},
+  url={https://arxiv.org/abs/2612.42275}
 }
 ```
 
